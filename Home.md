@@ -12,4 +12,6 @@ Welcome to the management_system wiki!
 
 4. 請git owner邀請本次新增的帳號，至信箱收信完成接受邀請的動作
 
+   ※參考資料 => [如何邀請其他帳號](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/)
+
 5. 最後收到內容有"You can now push to this repository."的信件後即可開始增修code到git上
